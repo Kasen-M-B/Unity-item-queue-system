@@ -12,7 +12,7 @@ public class QueueStateExample : MonoBehaviour, IHandItem
     [Header("Bools")]
     public bool active;
 
-    public void ToggleLight(InputAction.CallbackContext context)
+    public void Toggle(InputAction.CallbackContext context)
     {
         if (context.performed && QueueState.canChangeState)
         {
