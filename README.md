@@ -1,2 +1,3 @@
-# Videogame-item-queue-system
-C# system I developed to queue state transitions in my Unity project. This uses a interface to check active items and put them away before activating the called action.
+## Unity-item-queue-system
+# Overview
+Simple C# system I developed to queue state transitions in my Unity project. While basic this fixed a real problem I had in my video game.
