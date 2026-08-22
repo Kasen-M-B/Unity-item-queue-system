@@ -11,5 +11,5 @@ Before I had implemented this, the player could not grab a item without first em
 ### What I learned
 - ieumerators
 - interfaces
-- findby to find all interfaces
+- find all instances of a interface
 - timing so animations can finish before a new one is played
