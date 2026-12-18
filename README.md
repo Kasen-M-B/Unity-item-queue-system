@@ -9,7 +9,7 @@ Simple C# system I developed to queue state transitions in my Unity project. Whi
 - animation timing
 
 ### Overview
-`QueueState` is the brain of this system. Once a action is called ( Check the `QueueStateExample` for a example ), It searches for all scripts that implement the `IHandItem` interface. It uses that interface to check if the item is active. if a item is active, it puts it away. The IEnumerator will yield until the putt away method is over. After the time is up it calls the original queued action, and once the new item is equiped, a new queue can be added.
+`QueueState` is the brain of this system. Once a action is called ( Check the `QueueStateExample` for a example ), It searches for all scripts that implement the `IHandItem` interface. It uses that interface to check if the item is active. if a item is active, it puts it away. The IEnumerator will yield until the put away method is over. After the time is up it calls the original queued action, and once the new item is equiped, a new queue can be added.
 
 ### Files 
 `IHandItem`: Interface you include on all scripts on objects that can be put in a hand\
