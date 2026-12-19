@@ -41,11 +41,6 @@ public class QueueState : MonoBehaviour
             if (item.isActive())
             {
                 savedItem = item;
-
-                // So if opening a door puts a item away it does not make any sound
-                if (method == null && savedItem != null)
-                    WeaponManager.doorOpen = true;
-
                 yield return StartCoroutine(item.PutAway());
             }
         }
