@@ -1,4 +1,4 @@
-## 🎮 Unity-item-queue-system
+# 🎮 Unity-item-queue-system
 
 ![C#](https://img.shields.io/badge/C%23-239120.svg?style=flat&logo=csharp&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000.svg?style=flat&logo=unity&logoColor=white)
@@ -6,7 +6,7 @@
 Simple C# system I developed to queue state transitions in my Unity project. While basic this fixed a real problem I had in my video game.
 
 ## 🔭 Overview
-
+### Synopsis
 `QueueState` is the brain of this system. Once a action is called (Check the `QueueStateExample` for a example), It searches for all scripts that implement the `IHandItem` interface. It uses that interface to check if the item is active. if a item is active, it puts it away. The IEnumerator will yield until the put away method is over. After the time is up for all classes it calls the original queued action, and once the new item is equipped, a new queue can be added (Only one at a time).
 
 ### Skills used
